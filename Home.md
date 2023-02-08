@@ -1,1 +1,2 @@
-Welcome to the EECS3311-Project wiki!
+Welcome to the Gym Management of Facility, Memberships and Staff
+
