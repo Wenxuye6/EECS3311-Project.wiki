@@ -8,18 +8,5 @@ This basic logic of Third method bodyCheck is
 
 This basic logic of fourth method showMemberCard is
 
-
-
-
-
-
-
-
-
-
-
-
-
-[Logs](https://github.com/Wenxuye6/EECS3311-Project/blob/main/Logs.txt)
-[Planning Document](https://github.com/Wenxuye6/EECS3311-Project/blob/main/Planning%20Document(Team%20Number_%202).pdf)
-[Class diagram](https://github.com/Wenxuye6/EECS3311-Project/blob/main/Class%20Diagram.drawio.png)
+**Here is the link of the class:**
+[Membership class](https://github.com/Wenxuye6/EECS3311-Project/blob/main/src/Membership.java)
