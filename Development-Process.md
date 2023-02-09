@@ -1,13 +1,2 @@
-Requirements gathering and analysis: This involves gathering and documenting the requirements for the project, including functional and non-functional requirements, as well as any constraints or limitations.
-
-Design: Create a high-level design for the project, including the architecture, user interface design, and data structures. This stage should also involve creating a detailed design document that outlines the implementation details of the project.
-
-Implementation: Write the code to implement the project, following the design document. This stage may also involve creating unit tests and conducting code reviews to ensure that the code is of high quality.
-
-Testing: Conduct functional and non-functional testing to ensure that the project meets the requirements and is of high quality. This stage should involve both manual and automated testing.
-
-Deployment: Prepare the project for deployment, including creating any necessary installation packages and documenting the deployment process.
-
-Maintenance: Provide ongoing maintenance and support for the project, including fixing bugs and addressing any issues that arise.
-
-It's important to follow a structured development process to ensure that the project is completed on time, within budget, and to the required quality standards. The process can be iterative, with feedback from each stage informing the next, to ensure that the project is continuously improved throughout its lifecycle.
+Requirements gathering and analysis. Basic modelling of requirements through understanding of the client's business and discussion of processes with the client, resulting in a requirements specification. Abstract modelling of the external conditions and internal business requirements of the system by analyzing the requirements information, culminating in the outline design specification document. Detailed design. This section carries out the detailed design of the system (which also contains some code descriptions) based on the requirements and outline design. 
+Testing. Functional and non-functional tests are carried out to ensure that the project meets the requirements and is of high quality.
