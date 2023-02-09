@@ -1,0 +1,1 @@
+This is an assignment for EECS3311-Group2, where we are trying to build a gym management system to help the real gym to better manage and improve the service experience.
