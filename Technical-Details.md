@@ -1,8 +1,11 @@
 The overall architectural model we use for this gym management system application is the -View-Controller (MVC) design pattern, and then we have a basic user interface implemented using JButton, JTextField, and JLabel
-![mainpage](https://user-images.githubusercontent.com/122643293/217954314-3d822b98-109b-4691-a7d3-56e98459147e.png)
+![3](https://user-images.githubusercontent.com/122643293/218130422-80ca0ed4-de11-4abf-b81c-400aad164ed4.png)
+
 
 There is currently another user login screen which is also implemented using JButton + JLabel
-![image](https://user-images.githubusercontent.com/122643293/217957055-7cca6668-180d-47ac-a4f8-a4630ac35eed.png)
+![1](https://user-images.githubusercontent.com/122643293/218130207-0dbb73c2-b699-4b1a-831f-1cb3c4f40d5e.png)
+![2](https://user-images.githubusercontent.com/122643293/218130295-758e4da0-0ca0-4866-bbe4-88afba98155a.png)
+
 
 
 The data structures used in our programs, We use arrays to store and manage data, there is also some user data we use information from the MySQL database to hold the data.
