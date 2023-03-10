@@ -38,4 +38,4 @@ When creating an account, you will not be allowed to create an account if the re
 ![5](https://user-images.githubusercontent.com/122643293/224242275-4c75ec52-c472-4c61-aaea-9d8e5f77a1a0.png)
 ![6](https://user-images.githubusercontent.com/122643293/224242286-fc3911ef-efc2-4e21-a765-2f5de26efae1.png)
 
-The creation of accounts is also synchronized directly in the database
+The creation of accounts is also synchronized directly in the database. use JDBC connection to connect your Java classes to the DB, in your persistent laver
