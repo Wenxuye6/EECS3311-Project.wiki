@@ -13,3 +13,9 @@ The data structures used in our programs, We use arrays to store and manage data
 How the program handles exceptions and errors is that the code inside the try block is executed, and if an exception of type ExceptionType is thrown, it is caught by the catch block, which contains the code to handle the exception. The finally block contains code that is always executed, whether an exception is thrown or not. This keeping the program running in a stable state
 
 We set up mysql in a way that users cannot modify the content of the administrator's rights, which ensures the security of the program
+
+
+For iteration2 update:
+![1](https://user-images.githubusercontent.com/122643293/224195495-5d012b9f-a328-4d88-a4aa-068c44ed086b.png)
+Here we have used the multi-selection in swing to allow you to select different users for registration
+
