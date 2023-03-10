@@ -1,0 +1,1 @@
+1. [Architecture sketch](https://github.com/Wenxuye6/EECS3311-Project/blob/main/RIVISED%20Architecture%20sketch.pdf)
