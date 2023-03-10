@@ -15,9 +15,14 @@ How the program handles exceptions and errors is that the code inside the try bl
 We set up mysql in a way that users cannot modify the content of the administrator's rights, which ensures the security of the program
 
 
+
 For iteration2 update:
 
 ![1](https://user-images.githubusercontent.com/122643293/224195495-5d012b9f-a328-4d88-a4aa-068c44ed086b.png)
 
 Here we have used the multi-selection in swing to allow you to select different users for registration
 
+
+![2](https://user-images.githubusercontent.com/122643293/224203402-fe76aad8-6c40-4d65-986d-cb4457532d61.png)
+
+The home page has been updated a little to differentiate between the button area and the display area. Also updated to show different user methods in different user settings
