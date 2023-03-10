@@ -30,3 +30,7 @@ The home page has been updated a little to differentiate between the button area
 ![3](https://user-images.githubusercontent.com/122643293/224241372-9ad775de-a826-4f84-ac8b-3a09f6a9dacc.png)
 
 For example, if we now have a course called HERO, select the course and click delete, the course will disappear from the table and all other users will not be able to query the course, it will be synchronized directly in the database
+
+![4](https://user-images.githubusercontent.com/122643293/224241998-c944626d-9bea-4ea4-8426-f369aeae1bfc.png)
+
+When creating an account, you will not be allowed to create an account if the requirements are not filled
