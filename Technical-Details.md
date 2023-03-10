@@ -34,3 +34,8 @@ For example, if we now have a course called HERO, select the course and click de
 ![4](https://user-images.githubusercontent.com/122643293/224241998-c944626d-9bea-4ea4-8426-f369aeae1bfc.png)
 
 When creating an account, you will not be allowed to create an account if the requirements are not filled
+
+![5](https://user-images.githubusercontent.com/122643293/224242275-4c75ec52-c472-4c61-aaea-9d8e5f77a1a0.png)
+![6](https://user-images.githubusercontent.com/122643293/224242286-fc3911ef-efc2-4e21-a765-2f5de26efae1.png)
+
+The creation of accounts is also synchronized directly in the database
