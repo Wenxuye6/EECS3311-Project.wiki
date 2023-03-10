@@ -26,3 +26,7 @@ Here we have used the multi-selection in swing to allow you to select different 
 ![2](https://user-images.githubusercontent.com/122643293/224203402-fe76aad8-6c40-4d65-986d-cb4457532d61.png)
 
 The home page has been updated a little to differentiate between the button area and the display area. Also updated to show different user methods in different user settings
+
+![3](https://user-images.githubusercontent.com/122643293/224241372-9ad775de-a826-4f84-ac8b-3a09f6a9dacc.png)
+
+For example, if we now have a course called HERO, select the course and click delete, the course will disappear from the table and all other users will not be able to query the course, it will be synchronized directly in the database
