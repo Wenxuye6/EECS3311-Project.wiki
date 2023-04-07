@@ -39,3 +39,20 @@ When creating an account, you will not be allowed to create an account if the re
 ![6](https://user-images.githubusercontent.com/122643293/224242286-fc3911ef-efc2-4e21-a765-2f5de26efae1.png)
 
 The creation of accounts is also synchronized directly in the database. use JDBC connection to connect your Java classes to the DB, in your persistent laver
+
+
+
+For iteration3 update:
+
+![1](https://user-images.githubusercontent.com/122643293/230544951-3f96fedb-a4da-4502-9923-84e6023ad4e6.png)
+
+We have added a new equipment system and connected to the database.
+
+![2](https://user-images.githubusercontent.com/122643293/230545129-8090a6ce-399f-4dc4-8bd5-816cc7006c91.png)
+
+The BMI calculation is carried out automatically. BMI will be updated automatically when you make changes to the data
+
+![3](https://user-images.githubusercontent.com/122643293/230545513-700106f4-6b87-43b8-ba35-0864f6d64905.png)
+![4](https://user-images.githubusercontent.com/122643293/230545521-92316aa4-668f-4401-8f12-9d9d974d6549.png)
+
+The fund will also be automatically updated after the course is selected again
