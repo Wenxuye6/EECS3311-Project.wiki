@@ -21,10 +21,10 @@ After accepting client team3's suggestion, we added the creation and observation
 Iterations3
 
 We have fixed several bugs from client term
+
 There are Bug information:
-
 BMI does not update automatically.
-
 Inventory system is missing
+Adding courses does not decrease funds.
 
-Adding courses does not decrease funds
+In the meantime we have made updates. Reassign all database IDs as a continuous numerical sequence and then add the starting value to the SQL code. This will facilitate easier testing of the database. If a user already has access to a certain course, they will not be able to enroll in that same course again
